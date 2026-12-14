@@ -1,0 +1,15 @@
+fastapi
+uvicorn[standard]
+python-multipart
+pymupdf
+python-docx
+python-pptx
+langchain
+langchain-text-splitters
+langchain-google-genai
+langchain-community
+faiss-cpu
+python-dotenv
+supabase
+tavily-python
+fpdf2
