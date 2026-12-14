@@ -8,6 +8,7 @@ langchain
 langchain-text-splitters
 langchain-google-genai
 langchain-community
+google-api-core
 faiss-cpu
 python-dotenv
 supabase
